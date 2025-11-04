@@ -1,0 +1,38 @@
+# Build output
+bin/
+obj/
+*.user
+*.suo
+.vs/
+
+# Package files
+*.nupkg
+*.snupkg
+
+# Visual Studio cache
+.vscode/
+.idea/
+
+# Windows image file caches
+Thumbs.db
+ehthumbs.db
+
+# Folder config file
+Desktop.ini
+
+# Recycle Bin
+$RECYCLE.BIN/
+
+# Windows Installer files
+*.cab
+*.msi
+*.msm
+*.msp
+
+# Windows shortcuts
+*.lnk
+
+# NuGet
+packages/
+*.nuget.props
+*.nuget.targets

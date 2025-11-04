@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "cown (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "cown (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
